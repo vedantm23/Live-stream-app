@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>RTSP Livestream App</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+  <h2>🎥 RTSP Livestream App</h2>
+
+  <div id="input-section">
+    <input type="text" id="rtsp_url" placeholder="Enter RTSP URL" size="60">
+    <button onclick="startStream()">Play Stream</button>
+  </div>
+
+  <div id="video-container">
+    <video id="livestream" controls autoplay muted></video>
+    <div id="overlay-container"></div>
+  </div>
+
+  <div id="overlay-controls">
+    <input type="text" id="overlay_name" placeholder="Overlay Name">
+    <input type="text" id="overlay_text" placeholder="Overlay Text">
+    <button onclick="addOverlay()">Add Overlay</button>
+    <button onclick="saveOverlays()">💾 Save Overlays</button>
+    <button onclick="loadOverlays()">📂 Load Overlays</button>
+    <button onclick="clearOverlays()">🗑 Clear</button>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
+  <script src="/static/js/overlay.js"></script>
+</body>
+</html>
